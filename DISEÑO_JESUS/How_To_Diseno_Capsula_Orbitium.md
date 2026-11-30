@@ -1,216 +1,144 @@
-# How To: construir la cápsula Orbitium
+# How To: diseñar la cápsula Orbitium
 
 **SATLINK 2026 · Diseño físico**
 
-Sigue estos pasos para fabricar las tres partes de la estructura: **cuerpo de la cápsula, alerones y alojamiento del paracaídas** 
+Esta guía explica cómo desarrollar y documentar el diseño físico de la cápsula: desde convertir las necesidades de la misión en requisitos hasta revisar las vistas y preparar una configuración para prototipado. 
 
-![Cápsula Orbitium terminada](imagenes/VisualFinal.jpeg)
+![Prototipo Orbitium](imagenes/VisualFinal.jpeg)
 
-*Fotografía del resultado final.*
+*Prototipo de referencia para comprender la forma y la distribución general.*
 
-## Antes de comenzar
+## 1. Definir qué debe resolver la cápsula
 
-Reúne XPS, cúter, silicón RTV gris del proyecto. Ten a mano una regla y un marcador para trasladar las medidas. Para el montaje superior, prepara el paracaídas chico, su arnés, el anillo y el hilo de retención.
+Antes de dibujar, reúne las condiciones del proyecto y anótalas en una ficha de diseño. Separa los datos confirmados de las decisiones pendientes.
 
-> **Medidas de referencia:** las dimensiones proceden del manual técnico y son aproximadas. Comprueba las piezas y su ajuste antes de pegar. El espesor del XPS, las dimensiones de los alerones y la anchura del hueco del paracaídas requieren medición directa; las ilustraciones no son plantillas a escala.
+Registra, como mínimo:
 
-Trabaja sobre una base de corte y mantén los dedos fuera del recorrido del cúter. Para el acabado, usa pintura compatible con XPS.
+- Qué componentes debe alojar y qué volumen necesitan.
+- Qué caras requieren acceso, conexiones o elementos visibles.
+- Qué conjunto de recuperación debe poder acoplarse a la parte superior.
+- Qué condiciones de aterrizaje debe contemplar la base.
+- Qué límites de masa y dimensiones fija la convocatoria vigente.
+- Qué materiales y herramientas están disponibles.
 
-## Parte 1. Construir el cuerpo de la cápsula
+No asignes valores que no estén en la convocatoria o en una medición. Marca los datos faltantes como **pendientes de confirmar**.
 
-### Paso 1. Marcar las seis piezas del cuerpo
+## 2. Convertir las necesidades en requisitos verificables
 
-Traslada las medidas al XPS e identifica cada pieza para conservar su posición durante el armado.
+Escribe cada necesidad como una condición que puedas revisar en el modelo o en el prototipo. Por ejemplo: “la placa y la alimentación caben sin presionar cables” o “la cara de acceso puede abrirse para inspección”.
 
-| Pieza | Cantidad | Medida aproximada por pieza |
-| --- | --- | --- |
-| Frente y parte trasera | 2 | 20 × 20 cm |
-| Lateral izquierdo y lateral derecho | 2 | 15 × 20 cm |
-| Base y cierre superior | 2 | 20 × 15 cm |
+Organiza los requisitos en cuatro grupos:
 
-Comprueba cómo se encontrarán los bordes según el espesor del material. Estas medidas corresponden a piezas individuales; el tamaño exterior dependerá del ensamble.
+| Grupo | Qué definir |
+| --- | --- |
+| Envolvente | Forma, número de caras, dimensiones exteriores y material. |
+| Interior | Componentes, espacio libre, sujeciones, accesos y rutas de cable. |
+| Apoyo | Número, posición y geometría de los soportes de aterrizaje. |
+| Interfaz superior | Espacio y superficies de contacto para la cubierta y el sistema de recuperación. |
 
-### Paso 2. Cortar el frente y la parte trasera con cúter
+Agrega para cada requisito su fuente y cómo se comprobará. Así podrás distinguir una cota documentada de una estimación visual.
 
-Sujeta el XPS sobre la base de trabajo y corta por las marcas. Haz pasadas controladas y compara ambas piezas antes de continuar.
+## 3. Elegir la forma general y separar los conjuntos
 
-![Panel frontal](imagenes/Tapa_Frontal.png)
+Parte de una envolvente prismática y descompón el diseño en conjuntos que puedas dimensionar por separado: cuerpo, cierres, soportes inferiores, espacio interior y zona superior de interfaz. Mantén identificada la cubierta desmontable como una pieza externa distinta del cierre superior del cuerpo.
 
-*Ilustración del panel frontal de referencia.*
+El prototipo Orbitium documentado usa cuatro caras de XPS, cierres superior e inferior, cuatro soportes triangulares centrados —uno por cara— y una cubierta superior de XPS. Usa esta configuración como referencia del diseño existente, no como una obligación para otros vehículos.
 
-![Panel trasero](imagenes/Tapa_Trasera.png)
+![Vistas de diseño](imagenes/frontal.png)
 
-*Ilustración del panel trasero de referencia.*
+*Vista frontal ilustrada para identificar la envolvente y la posición de los soportes.*
 
-### Paso 3. Cortar los laterales, la base y el cierre superior
+![Vista lateral de diseño](imagenes/lateral.png)
 
-Corta los dos laterales siguiendo sus marcas. Después corta la base y el cierre superior, y presenta cada pieza en la posición que ocupará.
+*Vista lateral ilustrada para comparar proporciones y disposición.*
 
-![Panel lateral izquierdo](imagenes/Tapa_Lateral_Izquierda.png)
+## 4. Dimensionar la envolvente con las cotas disponibles
 
-*Ilustración del lateral izquierdo.*
+Usa primero las medidas registradas en el manual técnico. Para la configuración documentada, las cotas aproximadas de las piezas individuales son:
 
-![Panel lateral derecho](imagenes/Tapa_Lateral_Derecha.png)
+| Pieza | Cantidad | Medida de referencia |
+| --- | ---: | ---: |
+| Panel frontal y trasero | 2 | 20 × 20 cm cada uno |
+| Paneles laterales | 2 | 15 × 20 cm cada uno |
+| Cierres superior e inferior | 2 | 20 × 15 cm cada uno |
+| Cubierta superior | 1 | 15 × 15 cm; altura aproximada de 5 cm |
 
-*Ilustración del lateral derecho.*
+Estas dimensiones corresponden a piezas, no al tamaño exterior del conjunto. Antes de fijar las cotas finales, incorpora el espesor real del XPS y define cómo se encuentran las uniones. Mide directamente las dimensiones que el manual deja pendientes, como el espesor del material y la geometría exacta de los soportes. No escales las ilustraciones para obtener medidas.
 
-**Comprueba:** debes tener seis piezas identificadas. El cierre superior del cuerpo es distinto de la cubierta desmontable del paracaídas.
+## 5. Reservar y ordenar el volumen interior
 
-### Paso 4. Presentar las piezas sin pegamento
+Coloca en un esquema la placa, la alimentación, sensores, cableado y puntos de conexión. Usa las dimensiones de los componentes reales o sus hojas técnicas; dibuja su volumen envolvente y el espacio necesario para manipular conectores.
 
-Coloca las cuatro caras alrededor de la base y presenta el cierre superior. Revisa que los bordes coincidan y que las caras queden a escuadra. Si una pieza impide el ajuste, corrige el corte antes de aplicar el adhesivo.
+Comprueba en el esquema que:
 
-Deja prevista una cara de acceso para poder acomodar los componentes interiores.
+- Los componentes quedan sujetos y no chocan con las paredes.
+- La cara de acceso puede retirarse o abrirse para inspección.
+- El cierre no comprime cables ni cubre conexiones necesarias.
+- Los pasos de cable no interfieren con las interfaces externas.
+- El diseño permite revisar el interior antes de cerrar la cápsula.
 
-### Paso 5. Pegar los paneles con RTV gris
+![Distribución interior](imagenes/Capsula-Adentro.jpeg)
 
-Aplica RTV gris en los bordes de unión y arma el cuerpo manteniendo la posición comprobada en el paso anterior. Pega la base y el cierre superior, conservando temporalmente el acceso interior.
+*Fotografía de referencia del volumen interior y la cara de acceso.*
 
-Evita que el adhesivo invada el espacio destinado a los componentes.
+![Circuito y rutas interiores](imagenes/Adentro-with-circuito-nicromo.jpeg)
 
-![Estructura antes del acabado](imagenes/Parte-Enfrente-Sinterminar.jpeg)
+*Fotografía de referencia para ubicar el circuito y considerar los pasos de cable.*
 
-*Fotografía de la estructura armada antes del acabado exterior.*
+## 6. Diseñar los apoyos y la interfaz superior
 
-### Paso 6. Dejar curar y comprobar el acceso interior
+Para los soportes de aterrizaje, define su geometría a partir de la pieza y del prototipo medidos. En la configuración de referencia son cuatro piezas triangulares centradas en la parte inferior de cada cara.
 
-Espera el tiempo de curado indicado para el RTV utilizado. La bitácora citada por el manual registra aproximadamente 24 horas; comprueba el tiempo correspondiente al producto.
+Para la interfaz superior, reserva el espacio que ocupa el conjunto de recuperación y comprueba que la cubierta pueda asentarse y retirarse. El manual describe una cubierta de aproximadamente 15 × 15 × 5 cm con un hueco inferior cercano a 3 cm de profundidad. La anchura del hueco debe determinarse midiendo el conjunto real.
 
-Revisa que las juntas permanezcan firmes y que el panel de acceso ajuste. Antes de cerrarlo, comprueba que los componentes estén sujetos y que ningún cable quede prensado.
+El diseño debe mantener separados los roles de sus elementos: el arnés es la unión de carga con el paracaídas, mientras que el hilo de retención mantiene la cubierta hasta su liberación. Documenta las superficies de contacto, el volumen requerido y las posibles interferencias; consulta la guía específica para los procedimientos de amarre e integración.
 
-![Espacio interior de la cápsula](imagenes/Capsula-Adentro.jpeg)
+![Cubierta e interfaz superior](imagenes/Cubierta_Despliegue_Paracaidas.png)
 
-*Fotografía del interior y de la cara de acceso.*
+*Ilustración de referencia para estudiar el espacio de la cubierta y su relación con el conjunto superior.*
 
-![Distribución interior del circuito de nicromo](imagenes/Adentro-with-circuito-nicromo.jpeg)
+![Vista trasera](imagenes/trasera.png)
 
-*Fotografía de referencia para reservar espacio y comprobar el paso de los cables.*
+*Vista ilustrada de la zona trasera y de la disposición del mecanismo documentado.*
 
-**Resultado de esta parte:** cuerpo unido, juntas curadas y acceso interior comprobado.
+## 7. Preparar las vistas y el despiece
 
-## Parte 2. Cortar y colocar los alerones
+Cuando la distribución esté definida, representa el diseño de forma que otra persona pueda entenderlo y medirlo. Prepara:
 
-En el manual técnico, estas cuatro piezas se denominan **soportes de aterrizaje**.
+1. Una vista frontal, lateral y trasera con nombres de caras y orientación.
+2. Una vista superior que muestre la interfaz externa.
+3. Un esquema interior con componentes, accesos y rutas de cable.
+4. Un despiece con nombre, cantidad, material y cotas de cada pieza.
+5. Una tabla que indique cuáles cotas son medidas, aproximadas o pendientes.
 
-### Paso 7. Marcar los cuatro alerones en el XPS
+Mantén la misma orientación y los mismos nombres en todas las vistas. Si una ilustración es conceptual y no está a escala, indícalo junto a ella.
 
-Dibuja las cuatro piezas triangulares tomando como referencia la geometría del prototipo. Mide sus dimensiones directamente antes de cortar; la ilustración no proporciona cotas de fabricación.
+## 8. Revisar el diseño antes de fabricar
 
-![Despiece de los cuatro alerones](imagenes/Soportes_de_Aterrizaje.png)
+Haz una revisión de interferencias sobre el modelo, los planos o una presentación en seco de piezas. Revisa el cuerpo con el espesor real del material y considera cómo se podrá ensamblar cada conjunto.
 
-*Ilustración para identificar las cuatro piezas y su forma.*
+- ¿Cabrá cada componente y podrá sujetarse?
+- ¿Se puede acceder a las conexiones y retirar el panel previsto?
+- ¿Los cuatro apoyos conservan una posición simétrica y estable?
+- ¿La interfaz superior deja espacio para la cubierta y el sistema asociado?
+- ¿Se distinguen claramente el cierre del cuerpo y la cubierta desmontable?
+- ¿Están identificadas las cotas por confirmar?
+- ¿La masa y las dimensiones calculadas se compararon con los límites vigentes?
 
-### Paso 8. Cortar los alerones con cúter
+Si una respuesta es negativa o aún no se puede comprobar, registra el cambio necesario y actualiza las vistas antes de fabricar.
 
-Corta cada pieza por las marcas. Presenta los cuatro alerones contra el cuerpo para comprobar su orientación y el contacto de los bordes de unión.
+## 9. Prototipar, medir y registrar cambios
 
-**Comprueba:** cada pieza debe apoyar sobre su zona de pegado sin quedar inclinada por un corte irregular.
+Prepara un prototipo de la geometría aprobada y compara las piezas con el despiece. Registra las dimensiones reales, el espesor del XPS, la masa y cualquier ajuste realizado. Fotografía cada configuración identificable y anota fecha, versión y razón del cambio.
 
-### Paso 9. Pegar un alerón centrado en cada cara
+## Entregables del diseño
 
-Marca el centro de la zona inferior de cada cara. Aplica RTV gris en el borde de unión de cada alerón y colócalo con la parte saliente hacia afuera.
+- [ ] Ficha de requisitos con fuente y método de comprobación.
+- [ ] Vistas frontal, lateral, trasera y superior.
+- [ ] Esquema de distribución interior y accesos.
+- [ ] Despiece con materiales, cantidades y cotas.
+- [ ] Lista de medidas aproximadas o pendientes.
+- [ ] Registro de masa, dimensiones, versión y cambios del prototipo.
+- [ ] Revisión de interfaces y límites vigentes del proyecto.
 
-Mantén las esquinas libres y presenta el conjunto sobre una superficie plana para revisar la alineación de los cuatro apoyos.
-
-![Posición del alerón lateral](imagenes/Parte-lado-logo.jpeg)
-
-*Fotografía del prototipo terminado: úsala para comprobar la posición centrada del alerón. El acabado negro se realiza después del pegado.*
-
-### Paso 10. Dejar curar y revisar las cuatro uniones
-
-Respeta el curado del RTV antes de manipular los soportes. Comprueba que no se desplacen y que la cápsula apoye sin balancearse por diferencias en su colocación.
-
-**Resultado de esta parte:** cuatro alerones pegados, uno por cara, con las uniones firmes.
-
-## Parte 3. Preparar el alojamiento del paracaídas chico y terminar el conjunto
-
-El alojamiento corresponde a la **cubierta de despliegue**: una pieza de XPS con hueco inferior que se coloca sobre el paracaídas.
-
-### Paso 11. Marcar y cortar la cubierta con cúter
-
-Marca una pieza de aproximadamente **15 × 15 cm y 5 cm de altura**. Corta su contorno y comprueba que pueda asentarse en la zona superior de la cápsula.
-
-### Paso 12. Recortar el hueco inferior
-
-Marca el alojamiento en la cara que quedará orientada hacia el paracaídas. Retira el XPS con el cúter de forma gradual hasta obtener una profundidad aproximada de **3 cm**, conservando material en la parte superior.
-
-Ajusta la anchura del hueco al espacio requerido por el paracaídas preparado, tomando medidas sobre el conjunto real.
-
-![Cubierta y alojamiento del paracaídas](imagenes/Cubierta_Despliegue_Paracaidas.png)
-
-*Ilustración del hueco inferior y de la relación entre cubierta, paracaídas y arnés.*
-
-### Paso 13. Presentar la cubierta y comprobar el ajuste
-
-Coloca la cubierta sobre la zona del paracaídas y revisa su asiento. Corrige únicamente los puntos que impidan el ajuste.
-
-La cubierta debe poder retirarse: **no la pegues permanentemente al cuerpo**, al tejido ni al arnés. El pegado estructural corresponde al cuerpo y a los alerones; la cubierta se mantiene mediante el hilo de retención.
-
-### Paso 14. Dar el acabado con pintura negra
-
-Con las uniones curadas, retira la cubierta y protege el paracaídas, el arnés y los componentes. Pinta de negro las superficies exteriores del cuerpo, los alerones y la cubierta, siguiendo el acabado del prototipo.
-
-Revisa la cobertura de bordes y uniones, retoca los detalles visibles y deja secar según la pintura utilizada. Conserva libres los puntos de acceso y las superficies necesarias para retirar la cubierta.
-
-![Acabado frontal del prototipo](imagenes/Parte-Enfrente-Final.jpeg)
-
-*Fotografía de referencia del acabado negro y de los identificadores.*
-
-### Paso 15. Colocar los logotipos e identificadores
-
-Distribuye los logotipos sobre las caras exteriores tomando como referencia las fotografías. Colócalos con la pintura seca y revisa su alineación.
-
-Evita que los identificadores unan la cubierta con el cuerpo o bloqueen el panel de acceso y el mecanismo de retención.
-
-![Acabado lateral con logotipo Orbitium](imagenes/Parte-lado-logo.jpeg)
-
-*Fotografía de referencia para la ubicación del logotipo lateral.*
-
-![Vista frontal ilustrada](imagenes/frontal.png)
-
-*Ilustración para comparar la distribución frontal del conjunto.*
-
-![Vista lateral ilustrada](imagenes/lateral.png)
-
-*Ilustración para comparar el acabado y la disposición lateral.*
-
-### Paso 16. Acomodar el paracaídas y colocar la cubierta
-
-Comprueba la unión del paracaídas al arnés mediante el anillo. Ordena las líneas y acomoda el tejido sobre la parte superior, sin amarrarlo con sus propias líneas.
-
-Coloca la cubierta con el hueco orientado hacia el tejido. Revisa que ninguna línea quede atrapada entre sus bordes y el cuerpo.
-
-![Paracaídas y unión al arnés](imagenes/arnes_real.png)
-
-*Fotografía de referencia antes de colocar la cubierta.*
-
-### Paso 17. Revisar la retención y el espacio de liberación
-
-Con la alimentación del mecanismo desconectada, presenta el hilo que mantendrá la cubierta en posición. Comprueba su recorrido y la separación del nicromo respecto del XPS y del tejido, usando las referencias del manual.
-
-![Vista trasera del mecanismo](imagenes/trasera.png)
-
-*Ilustración de la disposición del hilo y del mecanismo de retención.*
-
-![Detalle real del nicromo](imagenes/nicromo_detalle_real.png)
-
-*Fotografía del terminal, el nicromo y las conexiones locales.*
-
-Retira manualmente la retención de prueba y levanta la cubierta. Comprueba que se separe sin arrastrar cables y que el paracaídas siga unido al arnés.
-
-**Comprueba:** esta revisión confirma el ajuste mecánico; las pruebas de activación eléctrica y de descenso se realizan por separado.
-
-### Paso 18. Revisar el resultado completo
-
-Coloca nuevamente el conjunto en su posición de preparación y compara el resultado con la fotografía inicial.
-
-- [ ] El cuerpo conserva sus paneles unidos y las juntas firmes.
-- [ ] Los cuatro alerones están centrados y bien adheridos.
-- [ ] El acabado negro está seco y los logotipos están colocados.
-- [ ] El acceso interior cierra sin prensar cables.
-- [ ] La cubierta se puede retirar sin pegarse al cuerpo.
-- [ ] El tejido y las líneas del paracaídas quedan libres.
-- [ ] El arnés mantiene unido el paracaídas a la cápsula al retirar la cubierta.
-
-**Resultado:** estructura construida y acabada, con el alojamiento del paracaídas ajustado para las siguientes comprobaciones de integración.
-
+**Resultado:** un diseño físico definido, representado y revisable antes de entrar al proceso independiente de fabricación e integración.
